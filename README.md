@@ -1,2 +1,2 @@
 # bluerosespa
-spa de relajacion
+Politicas de privacidad
